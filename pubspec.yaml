@@ -1,0 +1,42 @@
+name: dealer_motor_honda
+description: Dealer Motor Honda - UTS project
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.0
+  font_awesome_flutter: ^10.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+   
+    - assets/images/SPLASH.jpg 
+    - assets/images/honda.png
+    - assets/images/bender1.jpeg
+    - assets/images/bender2.jpeg
+    - assets/images/bender3.jpeg
+    - assets/images/marketing.png
+    - assets/images/cbr150r.png
+    - assets/images/beat.png
+    - assets/images/pcx.png
+    - assets/images/vario.png
+    - assets/images/CBR250RR.png
+    - assets/images/CBR500R.jpg
+    - assets/images/CBR.jpg
+    - assets/images/BEAT2.png
+    - assets/images/promo1.png
+    - assets/images/promo2.png
+    - assets/images/pp.png
